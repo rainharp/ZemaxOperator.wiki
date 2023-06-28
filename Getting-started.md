@@ -1,13 +1,14 @@
-To getting started, just copy matlab class file **ZDDE.m** to your project folder and instantiate it by using codes below:
+To getting started, just copy files to your project folder and instantiate it by using codes below:
 
+ZOS = ZDDE;
 `% Connect to as a standalone app and load an exist zmx file 'sample.zmx'.`
 
-`ZOS = ZDDE('sample.zmx');`
+ZOS.connect('sample.zmx');`
  
 or
 
 `% Connect as extension.`
 
-`ZOS = ZDDE(1);`
+ZOS.connect(1);`
 
 
